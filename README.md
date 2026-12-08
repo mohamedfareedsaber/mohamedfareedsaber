@@ -57,7 +57,7 @@ I ship **production systems**, not demo pages.
 | **Store & seller platforms** | MERN system design | Multi-role permissions | Production · private source |
 | **AI automation** | n8n · APIs · ops | Workflows across CRM / AI | Production · private source |
 
-Details & case notes → [mohamedfareed.yeniseycloud.com/#work](https://mohamedfareed.yeniseycloud.com/#work)
+Details & case notes → [mohamedfareed.yeniseycloud.com/#work](https://mohamedfareed.yenesey.com//#work)
 
 ---
 
