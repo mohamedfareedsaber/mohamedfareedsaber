@@ -43,7 +43,7 @@ I ship **production systems**, not demo pages.
 - 10+ shipped products across commerce, factories, clinics, and SaaS  
 - Bilingual products: Arabic-first when the market needs it  
 
-> Client & production repositories stay **private**. This profile is identity. The public record of what shipped lives on the [portfolio](https://mohamedfareed.yeniseycloud.com/).
+> Client & production repositories stay **private**. This profile is identity. The public record of what shipped lives on the [portfolio](https://mohamedfareed.yenesey.com/).
 
 ---
 
