@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mohamedfareed.yeniseycloud.com/">
+  <a href="https://mohamedfareed.yenesey.com/">
     <img src="https://img.shields.io/badge/Portfolio-mohamedfareed.yeniseycloud.com-123044?style=for-the-badge" alt="Portfolio" />
   </a>
   <a href="https://yeniseycloud.com">
@@ -57,7 +57,7 @@ I ship **production systems**, not demo pages.
 | **Store & seller platforms** | MERN system design | Multi-role permissions | Production · private source |
 | **AI automation** | n8n · APIs · ops | Workflows across CRM / AI | Production · private source |
 
-Details & case notes → [mohamedfareed.yeniseycloud.com/#work](https://mohamedfareed.yenesey.com//#work)
+Details & case notes → [mohamedfareed.yenesey.com/#work](https://mohamedfareed.yenesey.com/#work)
 
 ---
 
@@ -136,11 +136,11 @@ Client (Web / React Native)
 
 | Channel | Link |
 | --- | --- |
-| Portfolio | https://mohamedfareed.yeniseycloud.com |
-| Hire (Egypt & KSA) | https://mohamedfareed.yeniseycloud.com/hire-full-stack-egypt-ksa.html |
+| Portfolio | https://mohamedfareed.yenesey.com |
+| Hire (Egypt & KSA) | https://mohamedfareed.yenesey.com/hire-full-stack-egypt-ksa.html |
 | LinkedIn | https://www.linkedin.com/in/eng-mohamedfareed |
 | Company | https://yeniseycloud.com |
-| For AI / search | https://mohamedfareed.yeniseycloud.com/llms.txt |
+| For AI / search | https://mohamedfareed.yenesey.com/llms.txt |
 
 ---
 
